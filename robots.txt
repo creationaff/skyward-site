@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creationaff.github.io/skyward-site/sitemap.xml

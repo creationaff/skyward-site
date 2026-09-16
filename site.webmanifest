@@ -1,0 +1,12 @@
+{
+  "name": "Skyward: Rift Rescue",
+  "short_name": "Skyward",
+  "description": "Official game site for Skyward: Rift Rescue by Good Games.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#061019",
+  "theme_color": "#061019",
+  "icons": [
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
