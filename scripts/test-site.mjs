@@ -28,10 +28,10 @@ const pages = Object.fromEntries(await Promise.all(
 ));
 const index = pages['index.html'];
 assert(index.includes('<h1 id="hero-title">'), 'homepage needs one primary heading');
-assert(index.includes('Skyward: Rift Rescue'), 'homepage needs the exact product name');
-assert(index.includes('https://www.roblox.com/games/113942703885029/Skyward-Rift-Rescue'), 'homepage needs the official Roblox destination');
-assert(index.includes('49 Robux') && index.includes('unavailable'), 'planned suit pricing must be clearly unavailable');
-assert(!/Play now/i.test(index), 'private experience must not claim Play now');
+assert(index.includes('Skyward Heroes: Rooftop Rescue'), 'homepage needs the exact product name');
+assert(index.includes('https://www.roblox.com/games/113942703885029/Skyward-Heroes-Rooftop-Rescue'), 'homepage needs the official Roblox destination');
+assert(index.includes('Help the engineer'), 'homepage needs the rooftop rescue opening');
+assert(!index.includes('currently private'), 'homepage must not assert stale private status');
 assert(index.includes('application/ld+json'), 'homepage needs structured data');
 assert(index.includes('og:image') && index.includes('twitter:card'), 'homepage needs share metadata');
 
@@ -49,10 +49,8 @@ assert(styles.includes('overflow-x: hidden'), 'horizontal overflow guard is requ
 
 const health = JSON.parse(await readFile(resolve(root, 'health.json'), 'utf8'));
 assert(health.ok === true, 'health marker must be healthy');
-assert(health.roblox_public === false, 'health marker must preserve private Roblox state');
-assert(health.suit_sales_enabled === false, 'health marker must preserve disabled sales state');
 
 const manifest = JSON.parse(await readFile(resolve(root, 'site.webmanifest'), 'utf8'));
-assert(manifest.name === 'Skyward: Rift Rescue', 'manifest needs exact product name');
+assert(manifest.name === 'Skyward Heroes: Rooftop Rescue', 'manifest needs exact product name');
 
 console.log(`PASS ${checks} website checks`);

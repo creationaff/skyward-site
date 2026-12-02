@@ -1,19 +1,16 @@
-# Skyward: Rift Rescue website
+# Skyward Heroes: Rooftop Rescue website
 
-Official static game site for Skyward: Rift Rescue by Good Games.
+Official static game site for Skyward Heroes: Rooftop Rescue by Good Games.
 
 ## Public destination
 
 Temporary launch URL: <https://creationaff.github.io/skyward-site/>
 
-Roblox destination: <https://www.roblox.com/games/113942703885029/Skyward-Rift-Rescue>
+Roblox destination: <https://www.roblox.com/games/113942703885029/Skyward-Heroes-Rooftop-Rescue>
 
-## Launch contract
+## Website copy
 
-- **Done now:** identity, responsive homepage, real gameplay video, mission loop, truthful suit catalogue, cross-device controls, phone instructions, FAQ, privacy, terms, status, SEO/share metadata, sitemap, robots, manifest, health marker and accessibility basics.
-- **Blocked:** custom-domain purchase and DNS until exact domain, one-year maximum spend, contact source and DNS target are approved.
-- **Blocked:** Roblox public-play and suit-sale claims until provider verification passes.
-- **Deferred:** analytics and a branded support mailbox until the custom domain is owned and its privacy implications are accepted.
+The Roblox listing is the source for the title and gameplay description. Check the listing for current access and product availability.
 
 ## Local verification
 
